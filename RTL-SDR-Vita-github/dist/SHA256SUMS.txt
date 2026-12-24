@@ -1,0 +1,2 @@
+337825a9eba943b982dcabee047763383fa40309686c8a1500f90e5821bb42ef  rtlsdr-vita-0.2.0.vpk
+f4adecccc815899d6aea7f8c20afa9475950c54212fe68cc15ffafcaf801a717  rtlsdr_host.skprx

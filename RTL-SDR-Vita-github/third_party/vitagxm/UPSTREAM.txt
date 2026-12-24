@@ -1,0 +1,1 @@
+﻿VitaGXM upstream commit abbec510023bb4489385dd38a380059810c30248 (2026-12-21), MIT licensed; vendored include/ and src/ unmodified.
